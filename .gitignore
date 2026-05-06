@@ -1,0 +1,20 @@
+# This repo tracks only Claude Code config — ignore everything else
+/*
+!/.gitignore
+!/.claude
+
+# Inside .claude, ignore runtime/cache dirs; keep config and skills
+/.claude/cache
+/.claude/sessions
+/.claude/shell-snapshots
+/.claude/telemetry
+/.claude/worktrees
+/.claude/downloads
+/.claude/backups
+/.claude/mcp-needs-auth-cache.json
+/.claude/session-env
+/.claude/projects
+
+# Cloned skill source repos (installed locally as symlinks)
+/claude-skills-collection
+/claude-cookbooks
